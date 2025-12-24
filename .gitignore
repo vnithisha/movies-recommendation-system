@@ -1,0 +1,19 @@
+# PyCharm and IDE files
+.idea/
+.vscode/
+*.iml
+
+# Python environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Data and Models (If they are >100MB)
+# Only uncomment the line below if you ARE NOT using Git LFS
+# movies.pkl
+
+# OS specific files
+.DS_Store
+Thumbs.db
